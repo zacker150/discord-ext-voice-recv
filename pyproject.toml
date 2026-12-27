@@ -30,7 +30,7 @@ classifiers = [
 ]
 dependencies = [
     "davey>=0.1.6,<0.2",
-    "discord.py[voice] @ git+https://github.com/zacker150/discord.py@924076964dd28f1e3cea87de09648fe419984d47",
+    "discord.py[voice] @ git+https://github.com/zacker150/discord.py@8bcb8337347ae3e1a967a82af6888a2f376cbe91",
 ]
 
 [project.optional-dependencies]
