@@ -1,6 +1,10 @@
 # Update notes
 Notably, not a changelog, just notes.
 
+## 0.5.3a197
+- Update the discord.py fork, whose voice connections now recover from failed
+  reconnects, moves and voice server crashes.
+
 ## 0.5.3a196
 - Add MLS membership and member verification-code helpers, session diagnostics,
   and fresh native per-user decryption statistics keyed by audio SSRC.
